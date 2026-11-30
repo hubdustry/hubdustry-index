@@ -2620,8 +2620,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "a9d996325a4a3ca31f4932eb22a422c35e3c28ae",
-        "url": "https://github.com/TnmSpiroct/Exoprosopa/commit/a9d996325a4a3ca31f4932eb22a422c35e3c28ae"
+        "commit": "9de7ebf42394ce70a33b195364ac79d095bf5b10",
+        "url": "https://github.com/TnmSpiroct/Exoprosopa/commit/9de7ebf42394ce70a33b195364ac79d095bf5b10"
       },
       "latest": {
         "id": 446862433,
@@ -2791,42 +2791,78 @@
         "path": "mod.json",
         "name": "aquarion",
         "displayName": "Aquarion",
-        "version": "4.4.4",
+        "version": "4.5.1",
         "minGameVersion": "160.7",
         "java": true
       },
       "source": {
         "branch": "main",
-        "commit": "39eac8de1cb96928885c8627806ca10996a9f6c9",
-        "url": "https://github.com/Twcash/Aquarion/commit/39eac8de1cb96928885c8627806ca10996a9f6c9"
+        "commit": "d008cd78172c67033ec9d646893437a365e9c9ba",
+        "url": "https://github.com/Twcash/Aquarion/commit/d008cd78172c67033ec9d646893437a365e9c9ba"
       },
       "latest": {
-        "id": 441064299,
-        "tag": "4.4.4",
-        "name": "4.4.4",
-        "url": "https://github.com/Twcash/Aquarion/releases/tag/4.4.4",
-        "publishedAt": "2026-11-10T23:48:19Z",
+        "id": 463252152,
+        "tag": "4.5.1",
+        "name": "4.5.1",
+        "url": "https://github.com/Twcash/Aquarion/releases/tag/4.5.1",
+        "publishedAt": "2026-11-30T11:05:34Z",
         "prerelease": false,
         "assets": [
           {
-            "id": 733408742,
+            "id": 812328688,
             "name": "Aquarion.jar",
-            "sizeBytes": 142717975,
-            "digest": "sha256:4960ccffc37783299e5007d2230905f2a983e9a8b8c6fb776c10b7ec764fe769",
-            "updatedAt": "2026-11-10T23:48:19Z",
-            "url": "https://github.com/Twcash/Aquarion/releases/download/4.4.4/Aquarion.jar"
+            "sizeBytes": 65869324,
+            "digest": "sha256:31a2d5aae8c74792e1fe6ee240662ccf5190958de7958c300c362af367784f07",
+            "updatedAt": "2026-11-30T11:05:34Z",
+            "url": "https://github.com/Twcash/Aquarion/releases/download/4.5.1/Aquarion.jar"
           }
         ],
         "manifest": {
           "path": "mod.json",
           "name": "aquarion",
           "displayName": "Aquarion",
-          "version": "4.4.4",
+          "version": "4.5.1",
           "minGameVersion": "160.7",
           "java": true
         }
       },
       "releases": [
+        {
+          "id": 463252152,
+          "tag": "4.5.1",
+          "name": "4.5.1",
+          "url": "https://github.com/Twcash/Aquarion/releases/tag/4.5.1",
+          "publishedAt": "2026-11-30T11:05:34Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 812328688,
+              "name": "Aquarion.jar",
+              "sizeBytes": 65869324,
+              "digest": "sha256:31a2d5aae8c74792e1fe6ee240662ccf5190958de7958c300c362af367784f07",
+              "updatedAt": "2026-11-30T11:05:34Z",
+              "url": "https://github.com/Twcash/Aquarion/releases/download/4.5.1/Aquarion.jar"
+            }
+          ]
+        },
+        {
+          "id": 462958516,
+          "tag": "4.5.0",
+          "name": "4.5.0",
+          "url": "https://github.com/Twcash/Aquarion/releases/tag/4.5.0",
+          "publishedAt": "2026-11-30T05:39:28Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 811308134,
+              "name": "Aquarion.jar",
+              "sizeBytes": 65864789,
+              "digest": "sha256:0ce16cb373964a04b755a37e9e7d823db34495454137e5a3dba5e491d29e45e7",
+              "updatedAt": "2026-11-30T05:39:28Z",
+              "url": "https://github.com/Twcash/Aquarion/releases/download/4.5.0/Aquarion.jar"
+            }
+          ]
+        },
         {
           "id": 441064299,
           "tag": "4.4.4",
