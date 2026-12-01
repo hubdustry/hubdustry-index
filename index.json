@@ -804,42 +804,60 @@
         "path": "mod.hjson",
         "name": "modularis",
         "displayName": "Modularis",
-        "version": "0.6.1",
+        "version": "0.6.2",
         "minGameVersion": "158",
         "java": true
       },
       "source": {
         "branch": "master",
-        "commit": "05eb3f0b8afeddc12609fb403e56abacb2ff6ea5",
-        "url": "https://github.com/ion7274/Modularis/commit/05eb3f0b8afeddc12609fb403e56abacb2ff6ea5"
+        "commit": "c5d27f2c8d534caf7e6f827412f2f3f22f3ecdd9",
+        "url": "https://github.com/ion7274/Modularis/commit/c5d27f2c8d534caf7e6f827412f2f3f22f3ecdd9"
       },
       "latest": {
-        "id": 445318375,
-        "tag": "0.6.1",
-        "name": "0.6.1",
-        "url": "https://github.com/ion7274/Modularis/releases/tag/0.6.1",
-        "publishedAt": "2026-11-14T13:34:40Z",
+        "id": 465014249,
+        "tag": "0.6.2",
+        "name": "0.6.2",
+        "url": "https://github.com/ion7274/Modularis/releases/tag/0.6.2",
+        "publishedAt": "2026-12-01T15:55:01Z",
         "prerelease": false,
         "assets": [
           {
-            "id": 747593538,
-            "name": "Modularis.jar",
-            "sizeBytes": 4330659,
-            "digest": "sha256:c90cbfc4a70ae769ad8fca1f3e556d5cb3a5276e84b06647fd50a8de8c1d4975",
-            "updatedAt": "2026-11-14T13:34:40Z",
-            "url": "https://github.com/ion7274/Modularis/releases/download/0.6.1/Modularis.jar"
+            "id": 818114678,
+            "name": "modularis.jar",
+            "sizeBytes": 4383857,
+            "digest": "sha256:b0ab479b35f10a265f7f2d68c41a321ed9fcc958b2da2842dce8b24d0a584ef9",
+            "updatedAt": "2026-12-01T15:54:43Z",
+            "url": "https://github.com/ion7274/Modularis/releases/download/0.6.2/modularis.jar"
           }
         ],
         "manifest": {
           "path": "mod.hjson",
           "name": "modularis",
           "displayName": "Modularis",
-          "version": "0.6.1",
+          "version": "0.6.2",
           "minGameVersion": "158",
           "java": true
         }
       },
       "releases": [
+        {
+          "id": 465014249,
+          "tag": "0.6.2",
+          "name": "0.6.2",
+          "url": "https://github.com/ion7274/Modularis/releases/tag/0.6.2",
+          "publishedAt": "2026-12-01T15:55:01Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 818114678,
+              "name": "modularis.jar",
+              "sizeBytes": 4383857,
+              "digest": "sha256:b0ab479b35f10a265f7f2d68c41a321ed9fcc958b2da2842dce8b24d0a584ef9",
+              "updatedAt": "2026-12-01T15:54:43Z",
+              "url": "https://github.com/ion7274/Modularis/releases/download/0.6.2/modularis.jar"
+            }
+          ]
+        },
         {
           "id": 445318375,
           "tag": "0.6.1",
@@ -2797,8 +2815,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "96ab1729bc7508606e34a72413b1c3c4973edbe5",
-        "url": "https://github.com/Twcash/Aquarion/commit/96ab1729bc7508606e34a72413b1c3c4973edbe5"
+        "commit": "d4ce67b16676bf523467080b0e2eec7fe6950d3b",
+        "url": "https://github.com/Twcash/Aquarion/commit/d4ce67b16676bf523467080b0e2eec7fe6950d3b"
       },
       "latest": {
         "id": 463252152,
