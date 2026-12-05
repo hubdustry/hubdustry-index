@@ -747,15 +747,15 @@
       "manifest": {
         "path": "mod.hjson",
         "name": "azimut",
-        "displayName": "[[]#d2fffe]Azimuth[[]]",
+        "displayName": "[[]#b867ec]A[[]#c974dc]Z[[]#bb9ef3ff]I[[]#9a5bf6]M[[]#934bee]U[[]#8b75e1]T[[]#c1abd4]H",
         "version": "0.52",
         "minGameVersion": "160",
         "java": false
       },
       "source": {
         "branch": "main",
-        "commit": "73b051da68d5541c9f595f36a628dffceb8755ff",
-        "url": "https://github.com/DeerCarbonate/Azimuth/commit/73b051da68d5541c9f595f36a628dffceb8755ff"
+        "commit": "5b5be1389b5894196a08bb664d56835c78e177f4",
+        "url": "https://github.com/DeerCarbonate/Azimuth/commit/5b5be1389b5894196a08bb664d56835c78e177f4"
       },
       "latest": {
         "id": 411351085,
@@ -1851,8 +1851,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "28d23c783ce4d25fa6cb117e2fcfb3cb25ab36d6",
-        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/28d23c783ce4d25fa6cb117e2fcfb3cb25ab36d6"
+        "commit": "acbdbd8b5d7e544bad8ff28fc8f3eb706db64ca2",
+        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/acbdbd8b5d7e544bad8ff28fc8f3eb706db64ca2"
       },
       "latest": {
         "id": 416405706,
