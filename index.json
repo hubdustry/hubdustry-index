@@ -17,8 +17,8 @@
       },
       "source": {
         "branch": "master",
-        "commit": "d4258356b76badf4368697330e8c3e3300bb7181",
-        "url": "https://github.com/3Snake3/Sapphirium/commit/d4258356b76badf4368697330e8c3e3300bb7181"
+        "commit": "a9928c303941d16f0d5ddcc58a5b656c8175c707",
+        "url": "https://github.com/3Snake3/Sapphirium/commit/a9928c303941d16f0d5ddcc58a5b656c8175c707"
       },
       "latest": {
         "id": 215065531,
@@ -500,8 +500,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "caa8d84d2b8ce7f77373503decaba7a622f5cd97",
-        "url": "https://github.com/Catana791/Asthosus/commit/caa8d84d2b8ce7f77373503decaba7a622f5cd97"
+        "commit": "0683038116e8977049bd78a41d5e4536849b3f94",
+        "url": "https://github.com/Catana791/Asthosus/commit/0683038116e8977049bd78a41d5e4536849b3f94"
       },
       "latest": {
         "id": 388456830,
@@ -754,8 +754,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "673c72701aca9b57774a06dbb61397282a5618dc",
-        "url": "https://github.com/DeerCarbonate/Azimuth/commit/673c72701aca9b57774a06dbb61397282a5618dc"
+        "commit": "52136492978094fb674320a406c59f83aabd9252",
+        "url": "https://github.com/DeerCarbonate/Azimuth/commit/52136492978094fb674320a406c59f83aabd9252"
       },
       "latest": {
         "id": 411351085,
@@ -1898,15 +1898,15 @@
       "manifest": {
         "path": "mod.hjson",
         "name": "sfire-mod",
-        "displayName": "Saturation Firepower Mod",
+        "displayName": "S.F. - Tiberia'Sun",
         "version": "4.0.7",
         "minGameVersion": "160",
         "java": true
       },
       "source": {
         "branch": "main",
-        "commit": "d505146131ffd0c18e8a98cf32039a4614164033",
-        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/d505146131ffd0c18e8a98cf32039a4614164033"
+        "commit": "7aec48ffd0164aa854525dce595c6fd289f7bac9",
+        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/7aec48ffd0164aa854525dce595c6fd289f7bac9"
       },
       "latest": {
         "id": 416405706,
