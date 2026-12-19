@@ -17,8 +17,8 @@
       },
       "source": {
         "branch": "master",
-        "commit": "06a36783144e5324844cb199751a0161514a589d",
-        "url": "https://github.com/3Snake3/Sapphirium/commit/06a36783144e5324844cb199751a0161514a589d"
+        "commit": "7d05974bb5e2117cdd7a73c627e5730d2b3df741",
+        "url": "https://github.com/3Snake3/Sapphirium/commit/7d05974bb5e2117cdd7a73c627e5730d2b3df741"
       },
       "latest": {
         "id": 215065531,
@@ -1015,43 +1015,61 @@
       "manifest": {
         "path": "mod.hjson",
         "name": "ve",
-        "displayName": "Vanilla Expansion",
-        "version": "2.1.3.3",
+        "displayName": "Vanilla Expansion (VE)",
+        "version": "2.1.3.4",
         "minGameVersion": "160",
         "java": true
       },
       "source": {
         "branch": "main",
-        "commit": "19818bfb1137c82ad528bbac73a6fb4409745b74",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/19818bfb1137c82ad528bbac73a6fb4409745b74"
+        "commit": "6abab73bb35004b93899f5fe3131ad3f1687ef83",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/6abab73bb35004b93899f5fe3131ad3f1687ef83"
       },
       "latest": {
-        "id": 479325360,
-        "tag": "v2133-2",
-        "name": "v2.1.3.3-2 Ultimate Server Fix Update",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2133-2",
-        "publishedAt": "2026-12-12T09:10:13Z",
+        "id": 489030087,
+        "tag": "v2134",
+        "name": "v2.1.3.4 Statuses Rewritten Update",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134",
+        "publishedAt": "2026-12-19T11:34:52Z",
         "prerelease": false,
         "assets": [
           {
-            "id": 869374561,
-            "name": "vanilla-expansion21332.jar",
-            "sizeBytes": 32461624,
-            "digest": "sha256:eb9e24e905b7caa567792ce6907d12a5951f33193eff48f826bf3d7722cdc4fd",
-            "updatedAt": "2026-12-12T09:10:13Z",
-            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2133-2/vanilla-expansion21332.jar"
+            "id": 905699638,
+            "name": "vanilla-expansion2134.jar",
+            "sizeBytes": 32644910,
+            "digest": "sha256:72dd6ec6484e152c218c4b5855c6b324581f37c898f78eb2281299d4fcf9e31a",
+            "updatedAt": "2026-12-19T11:34:52Z",
+            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134/vanilla-expansion2134.jar"
           }
         ],
         "manifest": {
           "path": "mod.hjson",
           "name": "ve",
           "displayName": "Vanilla Expansion",
-          "version": "2.1.3.3",
+          "version": "2.1.3.4",
           "minGameVersion": "160",
           "java": true
         }
       },
       "releases": [
+        {
+          "id": 489030087,
+          "tag": "v2134",
+          "name": "v2.1.3.4 Statuses Rewritten Update",
+          "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134",
+          "publishedAt": "2026-12-19T11:34:52Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 905699638,
+              "name": "vanilla-expansion2134.jar",
+              "sizeBytes": 32644910,
+              "digest": "sha256:72dd6ec6484e152c218c4b5855c6b324581f37c898f78eb2281299d4fcf9e31a",
+              "updatedAt": "2026-12-19T11:34:52Z",
+              "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134/vanilla-expansion2134.jar"
+            }
+          ]
+        },
         {
           "id": 479325360,
           "tag": "v2133-2",
@@ -1905,8 +1923,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "233c420174f1d4c64b16e8fdd8f622c32d2e0c17",
-        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/233c420174f1d4c64b16e8fdd8f622c32d2e0c17"
+        "commit": "faf57ed930b275332b70f4580b3f633b36c65cc9",
+        "url": "https://github.com/RA2EXE/Saturation-Firepower/commit/faf57ed930b275332b70f4580b3f633b36c65cc9"
       },
       "latest": {
         "id": 416405706,
