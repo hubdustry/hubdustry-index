@@ -1022,36 +1022,54 @@
       },
       "source": {
         "branch": "main",
-        "commit": "6abab73bb35004b93899f5fe3131ad3f1687ef83",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/6abab73bb35004b93899f5fe3131ad3f1687ef83"
+        "commit": "86ebe251a596f8129e5d804fe5fdcc8cd866a2ef",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/86ebe251a596f8129e5d804fe5fdcc8cd866a2ef"
       },
       "latest": {
-        "id": 489030087,
-        "tag": "v2134",
-        "name": "v2.1.3.4 Statuses Rewritten Update",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134",
-        "publishedAt": "2026-12-19T11:34:52Z",
+        "id": 489074501,
+        "tag": "v2134-1",
+        "name": "v2.1.3.4-1 UI Fix Update",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134-1",
+        "publishedAt": "2026-12-19T12:37:44Z",
         "prerelease": false,
         "assets": [
           {
-            "id": 905699638,
-            "name": "vanilla-expansion2134.jar",
-            "sizeBytes": 32644910,
-            "digest": "sha256:72dd6ec6484e152c218c4b5855c6b324581f37c898f78eb2281299d4fcf9e31a",
-            "updatedAt": "2026-12-19T11:34:52Z",
-            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134/vanilla-expansion2134.jar"
+            "id": 905920686,
+            "name": "vanilla-expansion21341.jar",
+            "sizeBytes": 32645089,
+            "digest": "sha256:ba272dcf0270adff40a2fcfefd184227bbd13e5d9ce9b07e07e9038ae03d0de0",
+            "updatedAt": "2026-12-19T12:37:44Z",
+            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134-1/vanilla-expansion21341.jar"
           }
         ],
         "manifest": {
           "path": "mod.hjson",
           "name": "ve",
-          "displayName": "Vanilla Expansion",
+          "displayName": "Vanilla Expansion (VE)",
           "version": "2.1.3.4",
           "minGameVersion": "160",
           "java": true
         }
       },
       "releases": [
+        {
+          "id": 489074501,
+          "tag": "v2134-1",
+          "name": "v2.1.3.4-1 UI Fix Update",
+          "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134-1",
+          "publishedAt": "2026-12-19T12:37:44Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 905920686,
+              "name": "vanilla-expansion21341.jar",
+              "sizeBytes": 32645089,
+              "digest": "sha256:ba272dcf0270adff40a2fcfefd184227bbd13e5d9ce9b07e07e9038ae03d0de0",
+              "updatedAt": "2026-12-19T12:37:44Z",
+              "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134-1/vanilla-expansion21341.jar"
+            }
+          ]
+        },
         {
           "id": 489030087,
           "tag": "v2134",
