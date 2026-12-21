@@ -754,8 +754,8 @@
       },
       "source": {
         "branch": "main",
-        "commit": "fa8394b347930f882bc0895abb6bbea666c53628",
-        "url": "https://github.com/DeerCarbonate/Azimuth/commit/fa8394b347930f882bc0895abb6bbea666c53628"
+        "commit": "48c8adb6282e6ed6ecdc6f48d87c27da4d031238",
+        "url": "https://github.com/DeerCarbonate/Azimuth/commit/48c8adb6282e6ed6ecdc6f48d87c27da4d031238"
       },
       "latest": {
         "id": 411351085,
@@ -1016,42 +1016,60 @@
         "path": "mod.hjson",
         "name": "ve",
         "displayName": "Vanilla Expansion (VE)",
-        "version": "2.1.3.4",
+        "version": "2.1.3.5",
         "minGameVersion": "160",
         "java": true
       },
       "source": {
         "branch": "main",
-        "commit": "edad0bdcab281843902021687d53513971afe98e",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/edad0bdcab281843902021687d53513971afe98e"
+        "commit": "9b8daa5b844634bea85e625a4c8a56f50ba4b34e",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/commit/9b8daa5b844634bea85e625a4c8a56f50ba4b34e"
       },
       "latest": {
-        "id": 489074501,
-        "tag": "v2134-1",
-        "name": "v2.1.3.4-1 UI Fix Update",
-        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2134-1",
-        "publishedAt": "2026-12-19T12:37:44Z",
+        "id": 491645425,
+        "tag": "v2135",
+        "name": "v2.1.3.5 Better Dialog Update",
+        "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2135",
+        "publishedAt": "2026-12-21T18:19:10Z",
         "prerelease": false,
         "assets": [
           {
-            "id": 905920686,
-            "name": "vanilla-expansion21341.jar",
-            "sizeBytes": 32645089,
-            "digest": "sha256:ba272dcf0270adff40a2fcfefd184227bbd13e5d9ce9b07e07e9038ae03d0de0",
-            "updatedAt": "2026-12-19T12:37:44Z",
-            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2134-1/vanilla-expansion21341.jar"
+            "id": 917245571,
+            "name": "vanilla-expansion2135.jar",
+            "sizeBytes": 31448558,
+            "digest": "sha256:c2d378a164fee9884e344055f6cd1517e273381c97b3b6444e52e3439fbc0258",
+            "updatedAt": "2026-12-21T18:19:10Z",
+            "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2135/vanilla-expansion2135.jar"
           }
         ],
         "manifest": {
           "path": "mod.hjson",
           "name": "ve",
           "displayName": "Vanilla Expansion (VE)",
-          "version": "2.1.3.4",
+          "version": "2.1.3.5",
           "minGameVersion": "160",
           "java": true
         }
       },
       "releases": [
+        {
+          "id": 491645425,
+          "tag": "v2135",
+          "name": "v2.1.3.5 Better Dialog Update",
+          "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/tag/v2135",
+          "publishedAt": "2026-12-21T18:19:10Z",
+          "prerelease": false,
+          "assets": [
+            {
+              "id": 917245571,
+              "name": "vanilla-expansion2135.jar",
+              "sizeBytes": 31448558,
+              "digest": "sha256:c2d378a164fee9884e344055f6cd1517e273381c97b3b6444e52e3439fbc0258",
+              "updatedAt": "2026-12-21T18:19:10Z",
+              "url": "https://github.com/Martian238/Vanilla-Expansion-Mod/releases/download/v2135/vanilla-expansion2135.jar"
+            }
+          ]
+        },
         {
           "id": 489074501,
           "tag": "v2134-1",
